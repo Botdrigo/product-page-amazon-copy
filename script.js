@@ -22,27 +22,27 @@
 (function initGallery() {
   const images = [
     {
-      src: "https://placehold.co/500x500/1a1a2e/9b59ff?text=SleepSync+Lens",
+      src: "img1.png",
       alt: "SleepSync Lens – front view"
     },
     {
-      src: "https://placehold.co/500x500/16213e/00d4ff?text=Side+Profile+View",
+      src: "img2.png",
       alt: "SleepSync Lens – side profile"
     },
     {
-      src: "https://placehold.co/500x500/0f3460/ff6b9d?text=Hologram+Demo",
+      src: "img3.png",
       alt: "Holographic projection demo"
     },
     {
-      src: "https://placehold.co/500x500/533483/ffe066?text=NeuroDream+App+UI",
+      src: "img4.png",
       alt: "NeuroDream companion app interface"
     },
     {
-      src: "https://placehold.co/500x500/22223b/7ecba1?text=Charging+Case",
+      src: "img5.png",
       alt: "Wireless charging case"
     },
     {
-      src: "https://placehold.co/500x500/2d2d44/ff9900?text=▶+Product+Video",
+      src: "img6.png",
       alt: "Product video thumbnail"
     }
   ];
