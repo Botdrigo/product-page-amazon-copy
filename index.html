@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SleepSync Lens – AI Smart Contact Lens | Amazon-Style</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Ember:wght@400;700&family=Amazon+Ember&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- =============================
+     TOP NAVIGATION BAR
+============================= -->
+<header class="nav-top">
+  <div class="nav-top__inner">
+
+    <!-- Logo -->
+    <a href="#" class="nav-logo" aria-label="Amazoon Home">
+      <svg class="nav-logo__svg" viewBox="0 0 120 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="2" y="28" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#fff" letter-spacing="-1">amazoon</text>
+        <path d="M8 34 Q60 42 112 34" stroke="#FF9900" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <polygon points="108,31 114,34 108,37" fill="#FF9900"/>
+      </svg>
+    </a>
+
+    <!-- Deliver to -->
+    <div class="nav-deliver">
+      <span class="nav-deliver__icon">&#128205;</span>
+      <div>
+        <span class="nav-deliver__label">Deliver to</span>
+        <span class="nav-deliver__location">United States</span>
+      </div>
+    </div>
+
+    <!-- Search bar -->
+    <form class="nav-search" role="search">
+      <select class="nav-search__cat" aria-label="Search category">
+        <option>All</option>
+        <option>Electronics</option>
+        <option>Wearables</option>
+        <option>Health</option>
+        <option>Sleep Tech</option>
+      </select>
+      <input class="nav-search__input" type="text" placeholder="Search SleepSync Lens..." aria-label="Search" />
+      <button class="nav-search__btn" type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </button>
+    </form>
+
+    <!-- Right nav links -->
+    <nav class="nav-links" aria-label="User navigation">
+      <a href="#" class="nav-link">
+        <span class="nav-link__label">Hello, Sign in</span>
+        <span class="nav-link__main">Account &amp; Lists ▾</span>
+      </a>
+      <a href="#" class="nav-link">
+        <span class="nav-link__label">Returns</span>
+        <span class="nav-link__main">&amp; Orders</span>
+      </a>
+      <a href="#" class="nav-link nav-cart">
+        <span class="nav-cart__badge" id="cartCount">0</span>
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="white">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <span class="nav-link__main">Cart</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Sub-nav -->
+  <div class="nav-sub">
+    <div class="nav-sub__inner">
+      <a href="#" class="nav-sub__link nav-sub__link--menu">&#9776; All</a>
+      <a href="#" class="nav-sub__link">Today's Deals</a>
+      <a href="#" class="nav-sub__link">Customer Service</a>
+      <a href="#" class="nav-sub__link">Sleep Tech</a>
+      <a href="#" class="nav-sub__link">AI Wearables</a>
+      <a href="#" class="nav-sub__link">New Arrivals</a>
+      <a href="#" class="nav-sub__link">Best Sellers</a>
+      <a href="#" class="nav-sub__link nav-sub__link--prime">Try Prime</a>
+    </div>
+  </div>
+</header>
+
+<!-- =============================
+     BREADCRUMB
+============================= -->
+<div class="breadcrumb" aria-label="Breadcrumb">
+  <div class="container">
+    <nav>
+      <a href="#">Electronics</a> <span>›</span>
+      <a href="#">Wearables</a> <span>›</span>
+      <a href="#">Smart Lenses</a> <span>›</span>
+      <a href="#">AI Sleep Tech</a> <span>›</span>
+      <span>SleepSync Lens</span>
+    </nav>
+  </div>
+</div>
+
+<!-- =============================
+     PRODUCT DETAIL MAIN SECTION
+============================= -->
+<main class="product-main container" aria-label="Product detail">
+  <div class="product-layout">
+
+    <!-- ===== LEFT: IMAGE GALLERY ===== -->
+    <aside class="gallery" aria-label="Product images">
+      <div class="gallery__thumbs" role="list">
+        <button class="gallery__thumb gallery__thumb--active" aria-label="View image 1" data-index="0">
+          <img src="https://placehold.co/80x80/1a1a2e/9b59ff?text=Lens+1" alt="SleepSync Lens – front view" />
+        </button>
+        <button class="gallery__thumb" aria-label="View image 2" data-index="1">
+          <img src="https://placehold.co/80x80/16213e/00d4ff?text=Lens+2" alt="SleepSync Lens – side view" />
+        </button>
+        <button class="gallery__thumb" aria-label="View image 3" data-index="2">
+          <img src="https://placehold.co/80x80/0f3460/ff6b9d?text=Hologram" alt="Hologram projection demo" />
+        </button>
+        <button class="gallery__thumb" aria-label="View image 4" data-index="3">
+          <img src="https://placehold.co/80x80/533483/ffe066?text=App+UI" alt="Companion app interface" />
+        </button>
+        <button class="gallery__thumb" aria-label="View image 5" data-index="4">
+          <img src="https://placehold.co/80x80/22223b/7ecba1?text=Case" alt="Charging case" />
+        </button>
+        <button class="gallery__thumb" aria-label="View image 6 – video" data-index="5">
+          <img src="https://placehold.co/80x80/2d2d44/ff9900?text=▶ Video" alt="Product video thumbnail" />
+          <span class="gallery__play">▶</span>
+        </button>
+      </div>
+
+      <div class="gallery__main" id="mainImageWrap">
+        <img
+          id="mainImage"
+          src="https://placehold.co/500x500/1a1a2e/9b59ff?text=SleepSync+Lens"
+          alt="SleepSync Lens – AI Smart Contact Lens"
+          class="gallery__main-img"
+        />
+        <div class="gallery__badge">NEW 2025</div>
+      </div>
+    </aside>
+
+    <!-- ===== CENTER: PRODUCT INFO ===== -->
+    <section class="product-info" aria-label="Product information">
+
+      <!-- Title & brand -->
+      <h1 class="product-title">SleepSync Lens – AI-Powered Smart Contact Lens | Holographic Sleep Induction, Blue Light Blocking, Stress Reduction, Circadian Rhythm Optimizer</h1>
+      <p class="product-brand">
+        Visit the <a href="#">NeuroDream Technologies</a> Store
+        <span class="brand-badge">Brand</span>
+      </p>
+
+      <!-- Ratings row -->
+      <div class="ratings-row">
+        <div class="stars" aria-label="4.1 out of 5 stars">
+          <span class="star star--full" aria-hidden="true">★</span>
+          <span class="star star--full" aria-hidden="true">★</span>
+          <span class="star star--full" aria-hidden="true">★</span>
+          <span class="star star--full" aria-hidden="true">★</span>
+          <span class="star star--half" aria-hidden="true">★</span>
+        </div>
+        <a href="#reviews" class="ratings-count">4.1 &nbsp;|&nbsp; 2,847 ratings</a>
+        <span class="ratings-sep">|</span>
+        <a href="#" class="ratings-count">1,203 answered questions</a>
+      </div>
+
+      <!-- Badges row -->
+      <div class="badges-row">
+        <span class="badge badge--choice">Amazon's Choice</span>
+        <span class="badge badge--bestseller">#1 Best Seller in Smart Lenses</span>
+        <span class="badge badge--new">500+ bought in past month</span>
+      </div>
+
+      <!-- Divider -->
+      <hr class="product-divider" />
+
+      <!-- Price section -->
+      <div class="price-section">
+        <div class="price-deal">
+          <span class="price-label">Limited Time Deal</span>
+        </div>
+        <div class="price-main">
+          <span class="price-currency">$</span>
+          <span class="price-dollars">249</span>
+          <span class="price-cents">.99</span>
+        </div>
+        <div class="price-meta">
+          <span class="price-original">List Price: <s>$399.99</s></span>
+          <span class="price-save">Save $150.00 (37%)</span>
+        </div>
+        <div class="price-coupon">
+          <input type="checkbox" id="couponCheck" />
+          <label for="couponCheck">Apply 5% coupon &nbsp;<span class="coupon-tag">Clip this coupon</span></label>
+        </div>
+        <p class="price-note">Price includes applicable taxes. FREE Returns.</p>
+      </div>
+
+      <hr class="product-divider" />
+
+      <!-- Color / variant selection -->
+      <div class="variant-section">
+        <p class="variant-label">Color: <strong id="selectedColor">Nebula Indigo</strong></p>
+        <div class="variant-swatches">
+          <button class="swatch swatch--active" data-color="Nebula Indigo" style="background: linear-gradient(135deg,#1a1a2e,#9b59ff);" aria-label="Nebula Indigo"></button>
+          <button class="swatch" data-color="Cosmic Teal" style="background: linear-gradient(135deg,#0f3460,#00d4ff);" aria-label="Cosmic Teal"></button>
+          <button class="swatch" data-color="Aurora Pink" style="background: linear-gradient(135deg,#2d1b45,#ff6b9d);" aria-label="Aurora Pink"></button>
+          <button class="swatch" data-color="Solar Gold" style="background: linear-gradient(135deg,#2d2408,#ffe066);" aria-label="Solar Gold"></button>
+        </div>
+      </div>
+
+      <!-- Size / prescription -->
+      <div class="variant-section">
+        <p class="variant-label">Prescription Type: <strong id="selectedPrescription">Standard (0.00)</strong></p>
+        <div class="variant-pills">
+          <button class="pill pill--active" data-val="Standard (0.00)">Standard (0.00)</button>
+          <button class="pill" data-val="Mild (-1.00 to -2.00)">Mild (-1.00 to -2.00)</button>
+          <button class="pill" data-val="Moderate (-2.25 to -4.00)">Moderate (-2.25 to -4.00)</button>
+          <button class="pill" data-val="Strong (-4.25 to -6.00)">Strong (-4.25 to -6.00)</button>
+          <button class="pill pill--disabled" disabled data-val="Extreme (Custom)">Extreme (Custom)</button>
+        </div>
+      </div>
+
+      <hr class="product-divider" />
+
+      <!-- About this item -->
+      <div class="about-section">
+        <h2 class="section-heading">About this item</h2>
+        <ul class="about-list">
+          <li>
+            <strong>AI-Powered Sleep Induction:</strong> Embedded NeuroDream™ micro-processor analyzes your brainwave patterns in real time and projects ultra-soft holographic gradients to guide you from wakefulness to Stage-3 deep sleep in under 8 minutes (results may vary; deep sleepers may need 9 minutes).
+          </li>
+          <li>
+            <strong>Advanced Blue Light Quantum Shield:</strong> 99.7% blue light filtration with adaptive wavelength tuning — adjusts automatically from your laptop, phone, and the existential dread emanating from fluorescent office lights.
+          </li>
+          <li>
+            <strong>Stress Cortisol Suppression Mode:</strong> Biometric sensor detects elevated cortisol levels and activates a soothing aurora borealis micro-projection that most users describe as "being hugged by a very calm cloud."
+          </li>
+          <li>
+            <strong>Circadian Rhythm Optimizer™:</strong> Syncs with GPS, sunrise/sunset data, and your embarrassingly inconsistent sleep schedule to fine-tune melatonin production cues directly to your optic nerves.
+          </li>
+          <li>
+            <strong>72-Hour Continuous Wear:</strong> Ultra-breathable HydroSilk™ polymer ensures 99.4% oxygen permeability. Certified by 3 out of 4 fictional ophthalmology institutes.
+          </li>
+          <li>
+            <strong>Companion App (iOS &amp; Android):</strong> Full control over hologram themes (Forest, Ocean, Deep Space, Abstract Corporate Nightmare), sleep schedules, and firmware updates. <em>Firmware v3.2.1 now fixes the incident where the lens played whale songs in public spaces.</em>
+          </li>
+          <li>
+            <strong>What's in the Box:</strong> 1× Pair SleepSync Lenses, 1× Wireless Charging Case (8-charge capacity), 1× NeuroCal™ Calibration Tool, 1× Quick-Start Guide, and 1× strongly worded legal disclaimer.
+          </li>
+        </ul>
+      </div>
+
+    </section><!-- /product-info -->
+
+    <!-- ===== RIGHT: BUY BOX ===== -->
+    <aside class="buy-box" aria-label="Purchase options">
+
+      <div class="buy-box__price">
+        <span class="buy-box__currency">$</span><span class="buy-box__amount" id="buyBoxPrice">249.99</span>
+      </div>
+      <p class="buy-box__shipping">
+        <strong>FREE delivery</strong> <span id="deliveryDate">Thursday, June 5</span><br />
+        <a href="#">Fastest delivery</a>: <strong>Tomorrow, May 29</strong>
+      </p>
+
+      <div class="buy-box__stock">
+        <span class="in-stock">&#10003; In Stock</span>
+        <span class="stock-note">Only 12 left – order soon!</span>
+      </div>
+
+      <!-- Quantity -->
+      <div class="buy-box__qty">
+        <label for="qtySelect">Qty:</label>
+        <select id="qtySelect" class="qty-select" aria-label="Quantity">
+          <option>1</option><option>2</option><option>3</option>
+          <option>4</option><option>5</option>
+        </select>
+      </div>
+
+      <!-- Buttons -->
+      <button class="btn-cart" id="addToCartBtn" onclick="addToCart()">Add to Cart</button>
+      <button class="btn-buynow" onclick="buyNow()">Buy Now</button>
+
+      <div class="buy-box__divider"></div>
+
+      <!-- Secure transaction -->
+      <p class="buy-box__secure">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="#555" style="vertical-align:middle;margin-right:4px">
+          <path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.25C17.25 22.15 21 17.25 21 12V7L12 2z"/>
+        </svg>
+        Secure transaction
+      </p>
+
+      <div class="buy-box__meta">
+        <div><span>Ships from</span><span>Amazoon Fulfillment</span></div>
+        <div><span>Sold by</span><span>NeuroDream Technologies</span></div>
+        <div><span>Returns</span><span>Eligible for Return, Refund</span></div>
+      </div>
+
+      <!-- Gift option -->
+      <div class="buy-box__gift">
+        <input type="checkbox" id="giftCheck" />
+        <label for="giftCheck">Add a gift receipt for easy returns</label>
+      </div>
+
+      <div class="buy-box__divider"></div>
+
+      <!-- Wishlist / share -->
+      <div class="buy-box__actions">
+        <button class="btn-wishlist" onclick="addToWishlist()">♡ Add to Wish List</button>
+        <button class="btn-share">&#8679; Share</button>
+      </div>
+
+      <!-- Prime strip -->
+      <div class="prime-strip">
+        <span class="prime-logo">prime</span>
+        <span>Join Prime for exclusive deals</span>
+        <a href="#">Learn more</a>
+      </div>
+
+    </aside><!-- /buy-box -->
+
+  </div><!-- /product-layout -->
+</main>
+
+<!-- =============================
+     PRODUCT DETAILS / SPECS TABLE
+============================= -->
+<section class="specs-section container" aria-labelledby="specsHeading">
+  <h2 class="section-heading" id="specsHeading">Product information</h2>
+  <div class="specs-grid">
+
+    <!-- Technical specs -->
+    <div class="specs-table-wrap">
+      <h3 class="specs-sub-heading">Technical Specifications</h3>
+      <table class="specs-table" aria-label="Technical specifications">
+        <tbody>
+          <tr><th scope="row">Brand</th><td>NeuroDream Technologies</td></tr>
+          <tr><th scope="row">Model</th><td>SSL-7X PRO</td></tr>
+          <tr><th scope="row">Connectivity</th><td>Bluetooth 6.2, Near-Field Neural Link (NFNL™)</td></tr>
+          <tr><th scope="row">Processor</th><td>NeuroDream µ-Core 3nm AI Chip</td></tr>
+          <tr><th scope="row">Display Tech</th><td>Micro-OLED Holographic Projector (256 nits max)</td></tr>
+          <tr><th scope="row">Battery Life</th><td>72 hours (Standard Mode), 18 hours (Hologram Active)</td></tr>
+          <tr><th scope="row">Charge Time</th><td>45 minutes (Wireless Case)</td></tr>
+          <tr><th scope="row">Blue Light Filter</th><td>99.7% (380–500nm spectrum)</td></tr>
+          <tr><th scope="row">Sensors</th><td>EEG Micro-Array, Cortisol Biosensor, Pupil Tracker, Ambient Light</td></tr>
+          <tr><th scope="row">Water Resistance</th><td>IPX7 (up to 1m — not for ocean swimming or crying spells)</td></tr>
+          <tr><th scope="row">Compatibility</th><td>iOS 16+, Android 12+, Windows 11, macOS Ventura+</td></tr>
+          <tr><th scope="row">Diameter</th><td>14.2mm (standard contact lens size)</td></tr>
+          <tr><th scope="row">Base Curve</th><td>8.6mm</td></tr>
+          <tr><th scope="row">Material</th><td>HydroSilk™ Silicone Hydrogel + Graphene Mesh</td></tr>
+          <tr><th scope="row">Country of Origin</th><td>Manufactured in a secret underground lab somewhere in Iceland</td></tr>
+          <tr><th scope="row">Warranty</th><td>1 Year Limited (excludes hologram-induced existential crises)</td></tr>
+          <tr><th scope="row">Item Weight</th><td>0.00012 oz (per lens)</td></tr>
+          <tr><th scope="row">ASIN</th><td>B09XXSSL7X</td></tr>
+          <tr><th scope="row">Date First Available</th><td>March 14, 2025</td></tr>
+          <tr><th scope="row">Best Sellers Rank</th><td>#1 in Smart Lenses &nbsp;|&nbsp; #3 in AI Wearables &nbsp;|&nbsp; #7 in Things That Sound Illegal But Aren't</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Comparison table -->
+    <div class="specs-table-wrap">
+      <h3 class="specs-sub-heading">Compare with similar items</h3>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table" aria-label="Product comparison">
+          <thead>
+            <tr>
+              <th></th>
+              <th>SleepSync Lens SSL-7X <span class="this-item">(This item)</span></th>
+              <th>DreamShade Pro V2</th>
+              <th>VisoRest Alpha</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td><img src="https://placehold.co/80x80/1a1a2e/9b59ff?text=SSL-7X" alt="SSL-7X" /></td>
+              <td><img src="https://placehold.co/80x80/1a3a1a/44ff88?text=DreamShade" alt="DreamShade" /></td>
+              <td><img src="https://placehold.co/80x80/3a1a1a/ff8844?text=VisoRest" alt="VisoRest" /></td>
+            </tr>
+            <tr><th scope="row">Customer Rating</th><td>★★★★½ 4.1</td><td>★★★★ 3.8</td><td>★★★½ 3.5</td></tr>
+            <tr><th scope="row">Price</th><td>$249.99</td><td>$179.99</td><td>$149.99</td></tr>
+            <tr><th scope="row">Hologram</th><td>✔ Yes</td><td>✘ No</td><td>✘ No</td></tr>
+            <tr><th scope="row">AI Chip</th><td>✔ 3nm</td><td>✔ 5nm</td><td>✘ No</td></tr>
+            <tr><th scope="row">Blue Light Filter</th><td>99.7%</td><td>95%</td><td>88%</td></tr>
+            <tr><th scope="row">Battery Life</th><td>72 hrs</td><td>48 hrs</td><td>24 hrs</td></tr>
+            <tr><th scope="row">App</th><td>✔ iOS + Android</td><td>✔ iOS Only</td><td>✔ iOS + Android</td></tr>
+            <tr><th scope="row">Whale Song Bug</th><td>Fixed in v3.2.1</td><td>N/A</td><td>N/A</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =============================
+     CUSTOMER REVIEWS
+============================= -->
+<section class="reviews-section container" id="reviews" aria-labelledby="reviewsHeading">
+  <h2 class="section-heading" id="reviewsHeading">Customer reviews</h2>
+
+  <!-- Overall rating summary -->
+  <div class="reviews-summary">
+    <div class="reviews-overall">
+      <div class="reviews-overall__score">4.1</div>
+      <div class="stars stars--lg" aria-label="4.1 out of 5">
+        <span class="star star--full">★</span>
+        <span class="star star--full">★</span>
+        <span class="star star--full">★</span>
+        <span class="star star--full">★</span>
+        <span class="star star--half">★</span>
+      </div>
+      <p>2,847 global ratings</p>
+    </div>
+
+    <div class="rating-bars">
+      <div class="rating-bar-row">
+        <a href="#" class="rating-bar-label">5 star</a>
+        <div class="rating-bar"><div class="rating-bar__fill" style="width:52%"></div></div>
+        <span class="rating-bar-pct">52%</span>
+      </div>
+      <div class="rating-bar-row">
+        <a href="#" class="rating-bar-label">4 star</a>
+        <div class="rating-bar"><div class="rating-bar__fill" style="width:24%"></div></div>
+        <span class="rating-bar-pct">24%</span>
+      </div>
+      <div class="rating-bar-row">
+        <a href="#" class="rating-bar-label">3 star</a>
+        <div class="rating-bar"><div class="rating-bar__fill" style="width:12%"></div></div>
+        <span class="rating-bar-pct">12%</span>
+      </div>
+      <div class="rating-bar-row">
+        <a href="#" class="rating-bar-label">2 star</a>
+        <div class="rating-bar"><div class="rating-bar__fill" style="width:6%"></div></div>
+        <span class="rating-bar-pct">6%</span>
+      </div>
+      <div class="rating-bar-row">
+        <a href="#" class="rating-bar-label">1 star</a>
+        <div class="rating-bar"><div class="rating-bar__fill rating-bar__fill--red" style="width:6%"></div></div>
+        <span class="rating-bar-pct">6%</span>
+      </div>
+    </div>
+
+    <div class="review-aspects">
+      <h3>Review this product</h3>
+      <p>Share your thoughts with other customers</p>
+      <button class="btn-write-review">Write a customer review</button>
+    </div>
+  </div>
+
+  <hr class="product-divider" />
+  <h3 class="reviews-top-title">Top reviews from the United States</h3>
+
+  <!-- Individual reviews -->
+  <div class="review-list" id="reviewList">
+
+    <article class="review" aria-label="Customer review by SleepDeprivedDad99">
+      <div class="review__header">
+        <span class="review__avatar">SD</span>
+        <span class="review__author">SleepDeprivedDad99</span>
+        <span class="review__verified">✔ Verified Purchase</span>
+      </div>
+      <div class="review__stars stars" aria-label="5 out of 5 stars">
+        <span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span>
+        <span class="star star--full">★</span><span class="star star--full">★</span>
+      </div>
+      <h4 class="review__title">"Finally asleep before 3am. My wife is crying tears of joy."</h4>
+      <p class="review__date">Reviewed in the United States on May 12, 2025</p>
+      <p class="review__body">I've had insomnia for 11 years. Tried everything. Melatonin gummies, white noise machines, reading tax forms. Nothing worked. These lenses have me out in 7 minutes flat. The holographic aurora mode is genuinely gorgeous — it's like having a tiny IMAX on your eyeball. Only complaint: the Cosmic Forest theme scared my cat. She has not forgiven me.</p>
+      <div class="review__helpful">
+        <span>Helpful?</span>
+        <button class="btn-helpful">👍 Yes (487)</button>
+        <button class="btn-helpful">👎 No (12)</button>
+      </div>
+    </article>
+
+    <article class="review" aria-label="Customer review by ExamDisaster2025">
+      <div class="review__header">
+        <span class="review__avatar" style="background:#d63031;">ED</span>
+        <span class="review__author">ExamDisaster2025</span>
+        <span class="review__verified">✔ Verified Purchase</span>
+      </div>
+      <div class="review__stars stars" aria-label="1 out of 5 stars">
+        <span class="star star--full star--red">★</span><span class="star star--empty">★</span><span class="star star--empty">★</span>
+        <span class="star star--empty">★</span><span class="star star--empty">★</span>
+      </div>
+      <h4 class="review__title">"The lens started playing whale noises during my math exam."</h4>
+      <p class="review__date">Reviewed in the United States on April 3, 2025</p>
+      <p class="review__body">I forgot to remove them before my calculus final. About 20 minutes in, the stress sensor apparently detected my existential panic, activated "ocean calm mode," and began broadcasting whale songs directly into my auditory cortex. I could not explain to my professor why I kept mouthing "beautiful" at problem 7. I failed. The whales were immaculate though. 1 star because there is no option for 0, but honestly a 5/5 spiritual experience.</p>
+      <div class="review__helpful">
+        <span>Helpful?</span>
+        <button class="btn-helpful">👍 Yes (2,134)</button>
+        <button class="btn-helpful">👎 No (3)</button>
+      </div>
+    </article>
+
+    <article class="review" aria-label="Customer review by QuantumCat_Karen">
+      <div class="review__header">
+        <span class="review__avatar" style="background:#6c5ce7;">QK</span>
+        <span class="review__author">QuantumCat_Karen</span>
+        <span class="review__verified">✔ Verified Purchase</span>
+      </div>
+      <div class="review__stars stars" aria-label="2 out of 5 stars">
+        <span class="star star--full star--red">★</span><span class="star star--full star--red">★</span><span class="star star--empty">★</span>
+        <span class="star star--empty">★</span><span class="star star--empty">★</span>
+      </div>
+      <h4 class="review__title">"It thought my teacher was a security threat."</h4>
+      <p class="review__date">Reviewed in the United States on March 28, 2025</p>
+      <p class="review__body">The AI vision assist feature is in beta and apparently has strong opinions about people who stand too close to your desk at suspicious times. My geography teacher leaned over to check my notes and the lens immediately overlaid a large red bounding box around her labeled "UNKNOWN AGENT – MAINTAIN DISTANCE." She saw the light flicker in my eye and asked if I was "okay." I said yes. The lens disagreed. Adding one extra star because it wasn't entirely wrong about her.</p>
+      <div class="review__helpful">
+        <span>Helpful?</span>
+        <button class="btn-helpful">👍 Yes (1,876)</button>
+        <button class="btn-helpful">👎 No (8)</button>
+      </div>
+    </article>
+
+    <article class="review" aria-label="Customer review by NightOwlConverted">
+      <div class="review__header">
+        <span class="review__avatar" style="background:#00b894;">NC</span>
+        <span class="review__author">NightOwlConverted</span>
+        <span class="review__verified">✔ Verified Purchase</span>
+      </div>
+      <div class="review__stars stars" aria-label="5 out of 5 stars">
+        <span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span>
+        <span class="star star--full">★</span><span class="star star--full">★</span>
+      </div>
+      <h4 class="review__title">"Changed my life. I am now a morning person. My family doesn't recognize me."</h4>
+      <p class="review__date">Reviewed in the United States on May 1, 2025</p>
+      <p class="review__body">Three weeks ago I could not fall asleep before 2am if you paid me. Now I'm unconscious by 10:30 and waking up refreshed at 6am to make smoothies. Real smoothies. With kale. I don't know who I am anymore but my cortisol levels are apparently excellent. The Circadian Optimizer updated my sleep window on day 4 and since then it's been smooth sailing. My therapist says she's "concerned but impressed." 5 stars.</p>
+      <div class="review__helpful">
+        <span>Helpful?</span>
+        <button class="btn-helpful">👍 Yes (643)</button>
+        <button class="btn-helpful">👎 No (5)</button>
+      </div>
+    </article>
+
+    <article class="review" aria-label="Customer review by TechSkeptic_Phil">
+      <div class="review__header">
+        <span class="review__avatar" style="background:#e17055;">TP</span>
+        <span class="review__author">TechSkeptic_Phil</span>
+        <span class="review__verified">✔ Verified Purchase</span>
+      </div>
+      <div class="review__stars stars" aria-label="3 out of 5 stars">
+        <span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span>
+        <span class="star star--empty">★</span><span class="star star--empty">★</span>
+      </div>
+      <h4 class="review__title">"Works great except it's now in a disagreement with my smart fridge."</h4>
+      <p class="review__date">Reviewed in the United States on April 22, 2025</p>
+      <p class="review__body">Sleep quality? Genuinely excellent. No complaints there. However, after the firmware update that enables "smart home sleep prep mode," my lens and my LG smart fridge are now in direct conflict over my bedtime. The fridge wants me to store energy at 11pm. The lens wants me asleep by 10:45. Every night at 10:46, the fridge makes a passive-aggressive ice dispensing sound. Three stars pending resolution of the cold war happening in my kitchen.</p>
+      <div class="review__helpful">
+        <span>Helpful?</span>
+        <button class="btn-helpful">👍 Yes (1,022)</button>
+        <button class="btn-helpful">👎 No (19)</button>
+      </div>
+    </article>
+
+    <!-- Hidden reviews (loaded by JS) -->
+    <article class="review review--hidden" aria-label="Customer review by DrMorpheus_MD">
+      <div class="review__header">
+        <span class="review__avatar" style="background:#0984e3;">DM</span>
+        <span class="review__author">DrMorpheus_MD</span>
+        <span class="review__verified">✔ Verified Purchase</span>
+      </div>
+      <div class="review__stars stars" aria-label="4 out of 5 stars">
+        <span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span>
+        <span class="star star--full">★</span><span class="star star--empty">★</span>
+      </div>
+      <h4 class="review__title">"As a sleep doctor I am simultaneously impressed and concerned."</h4>
+      <p class="review__date">Reviewed in the United States on April 8, 2025</p>
+      <p class="review__body">The EEG data this thing outputs is genuinely sophisticated for a contact lens. I've been analyzing my patients' sleep data for 20 years and some of the insights from the NeuroDream app rival clinical PSG results. That said, I'd like a word with whoever programmed the "Doctor Mode" feature to show a popup reading "You seem stressed — have you considered NOT being a doctor?" every time I open the app after 10pm. I'm taking one star off for that alone. The lens is not wrong, but still.</p>
+      <div class="review__helpful">
+        <span>Helpful?</span>
+        <button class="btn-helpful">👍 Yes (891)</button>
+        <button class="btn-helpful">👎 No (7)</button>
+      </div>
+    </article>
+
+  </div>
+
+  <button class="btn-load-reviews" id="loadMoreBtn" onclick="loadMoreReviews()">
+    See all 2,847 reviews
+  </button>
+
+</section>
+
+<!-- =============================
+     RELATED PRODUCTS
+============================= -->
+<section class="related-section container" aria-labelledby="relatedHeading">
+  <h2 class="section-heading" id="relatedHeading">Frequently bought together</h2>
+  <div class="related-bundle">
+    <div class="bundle-product">
+      <img src="https://placehold.co/150x150/1a1a2e/9b59ff?text=SleepSync+Lens" alt="SleepSync Lens" />
+      <span class="bundle-plus">+</span>
+    </div>
+    <div class="bundle-product">
+      <img src="https://placehold.co/150x150/0f3460/44ff88?text=NeuroPillow+Pro" alt="NeuroPillow Pro" />
+      <span class="bundle-plus">+</span>
+    </div>
+    <div class="bundle-product">
+      <img src="https://placehold.co/150x150/2d1b45/ffe066?text=SleepSync+App+Premium" alt="SleepSync App Premium" />
+    </div>
+    <div class="bundle-total">
+      <p>Total price: <strong>$399.97</strong></p>
+      <p class="bundle-save">You save: $80.00</p>
+      <button class="btn-bundle" onclick="addBundleToCart()">Add all 3 to Cart</button>
+    </div>
+  </div>
+
+  <hr class="product-divider" />
+
+  <h2 class="section-heading">Customers also viewed</h2>
+  <div class="related-grid" id="relatedGrid">
+
+    <div class="related-card">
+      <img src="https://placehold.co/200x200/0f3460/44ff88?text=NeuroPillow+Pro" alt="NeuroPillow Pro" />
+      <p class="related-card__title">NeuroPillow Pro – AI Memory Foam with Sleep Stage Detection</p>
+      <div class="stars" aria-label="4.4 stars"><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--half">★</span></div>
+      <p class="related-card__reviews">3,211</p>
+      <p class="related-card__price">$119.99</p>
+      <button class="btn-related-cart">Add to Cart</button>
+    </div>
+
+    <div class="related-card">
+      <img src="https://placehold.co/200x200/1a3a1a/ff6b9d?text=DreamBand+X7" alt="DreamBand X7" />
+      <p class="related-card__title">DreamBand X7 – Binaural Beat Headband for Deep Sleep</p>
+      <div class="stars" aria-label="4.2 stars"><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--half">★</span></div>
+      <p class="related-card__reviews">1,542</p>
+      <p class="related-card__price">$89.99</p>
+      <button class="btn-related-cart">Add to Cart</button>
+    </div>
+
+    <div class="related-card">
+      <img src="https://placehold.co/200x200/2d2408/00d4ff?text=CortisoCool+Patch" alt="CortisoCool Patch" />
+      <p class="related-card__title">CortisoCool Dermal Patch – 30-Day Cortisol Reduction System</p>
+      <div class="stars" aria-label="3.9 stars"><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--empty">★</span></div>
+      <p class="related-card__reviews">887</p>
+      <p class="related-card__price">$49.99</p>
+      <button class="btn-related-cart">Add to Cart</button>
+    </div>
+
+    <div class="related-card">
+      <img src="https://placehold.co/200x200/3a1a1a/9b59ff?text=SleepSync+App+Premium" alt="SleepSync App Premium" />
+      <p class="related-card__title">SleepSync App – Premium 1-Year Subscription (Hologram Themes Pack)</p>
+      <div class="stars" aria-label="4.6 stars"><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span></div>
+      <p class="related-card__reviews">5,674</p>
+      <p class="related-card__price">$29.99</p>
+      <button class="btn-related-cart">Add to Cart</button>
+    </div>
+
+    <div class="related-card">
+      <img src="https://placehold.co/200x200/22223b/ff9900?text=NeuroDream+Case+Pro" alt="NeuroDream Charging Case Pro" />
+      <p class="related-card__title">NeuroDream Wireless Charging Case Pro – 16-Charge Capacity</p>
+      <div class="stars" aria-label="4.3 stars"><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--half">★</span></div>
+      <p class="related-card__reviews">2,109</p>
+      <p class="related-card__price">$59.99</p>
+      <button class="btn-related-cart">Add to Cart</button>
+    </div>
+
+    <div class="related-card">
+      <img src="https://placehold.co/200x200/1a2e1a/ff6b9d?text=HydroSilk+Solution" alt="HydroSilk Lens Solution" />
+      <p class="related-card__title">HydroSilk+ Lens Solution – 3-Month Supply, Compatible with All SleepSync Models</p>
+      <div class="stars" aria-label="4.7 stars"><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span><span class="star star--full">★</span></div>
+      <p class="related-card__reviews">9,847</p>
+      <p class="related-card__price">$24.99</p>
+      <button class="btn-related-cart">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- =============================
+     CART TOAST NOTIFICATION
+============================= -->
+<div class="cart-toast" id="cartToast" role="alert" aria-live="polite"></div>
+
+<!-- =============================
+     FOOTER
+============================= -->
+<footer class="footer" aria-label="Footer">
+
+  <!-- Back to top -->
+  <div class="footer-top">
+    <a href="#" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a>
+  </div>
+
+  <!-- Main footer links -->
+  <div class="footer-main">
+    <div class="footer-col">
+      <h4>Get to Know Us</h4>
+      <ul>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">About Amazoon</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Amazoon Devices</a></li>
+        <li><a href="#">Amazoon Science</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Make Money with Us</h4>
+      <ul>
+        <li><a href="#">Sell products on Amazoon</a></li>
+        <li><a href="#">Sell on Amazoon Business</a></li>
+        <li><a href="#">Sell apps on Amazoon</a></li>
+        <li><a href="#">Become an Affiliate</a></li>
+        <li><a href="#">Advertise Your Products</a></li>
+        <li><a href="#">Self-Publish with KDP</a></li>
+        <li><a href="#">Host an Amazoon Hub</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Amazoon Payment Products</h4>
+      <ul>
+        <li><a href="#">Amazoon Business Card</a></li>
+        <li><a href="#">Shop with Points</a></li>
+        <li><a href="#">Reload Your Balance</a></li>
+        <li><a href="#">Amazoon Currency Converter</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Let Us Help You</h4>
+      <ul>
+        <li><a href="#">Amazoon and COVID-19</a></li>
+        <li><a href="#">Your Account</a></li>
+        <li><a href="#">Your Orders</a></li>
+        <li><a href="#">Shipping Rates &amp; Policies</a></li>
+        <li><a href="#">Amazoon Prime</a></li>
+        <li><a href="#">Returns &amp; Replacements</a></li>
+        <li><a href="#">Manage Your Content</a></li>
+        <li><a href="#">Amazoon Assistant</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer bottom -->
+  <div class="footer-bottom">
+    <div class="footer-bottom__inner">
+      <a href="#" class="footer-logo" aria-label="Amazoon Home">
+        <svg viewBox="0 0 120 38" width="100" height="32" fill="none">
+          <text x="2" y="28" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#fff" letter-spacing="-1">amazoon</text>
+          <path d="M8 34 Q60 40 112 34" stroke="#FF9900" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <div class="footer-bottom__links">
+        <a href="#">Conditions of Use</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Consumer Health Data Privacy Disclosure</a>
+        <a href="#">Your Ads Privacy Choices</a>
+      </div>
+      <p class="footer-copyright">© 1996–2025, Amazoon.com, Inc. or its affiliates. All rights reserved. (This is a fictional demo page — no actual AI contact lenses were harmed.)</p>
+    </div>
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
